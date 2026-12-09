@@ -2,6 +2,9 @@
 
 Recipes to build `FairShip` and its dependencies using `aliBuild`
 
+See also the [shipdist](https://shipsoft.github.io/Documentation/shipdist/) and [cvmfs_release](https://shipsoft.github.io/Documentation/cvmfs-release/)
+pages of the SHiP software documentation.
+
 ## Overview
 
 FairShip depends on a large software stack (ROOT, Geant4, Pythia, GENIE,
